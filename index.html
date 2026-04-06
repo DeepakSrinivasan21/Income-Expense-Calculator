@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Income Expense Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Income Expense Calculator</h2>
+        <div class="input-box">
+            <input type="text" id="text" placeholder="Description">
+            <input type="number" id="amount" placeholder="Enter Amount">
+            <input type="date" id="date">
+
+            <div class="type">
+                <label><input type="radio" name="type" value="income" checked>Income</label>
+                <label><input type="radio" name="type" value="expense">Expense</label>
+            </div>
+
+            <button onclick="addData()">Add</button>
+            <button onclick="resetForm()">Reset</button>
+        </div>
+
+        <div class="summary">
+            <h3>Balance: ₹ <span id="balance">0</span></h3>
+            <p>Income: ₹ <span id="income">0</span></p>
+            <p>Expense: ₹ <span id="expense">0</span></p>
+        </div>
+
+        <div class="filters">
+            <label><input type="radio" name="filter" value="all" checked>All</label>
+            <label><input type="radio" name="filter" value="income"> Income</label>
+            <label><input type="radio" name="filter" value="expense"> Expense</label>
+        </div>
+
+        <ul id="list"></ul>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
